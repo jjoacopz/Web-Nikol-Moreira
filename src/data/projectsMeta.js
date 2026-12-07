@@ -338,6 +338,18 @@ export const projectsMeta = {
         "Styling development for the product photography for Raidistas' website, working on the selection, styling and coordination of looks for the online presentation of the SS/26 collection.",
     },
   },
+  '29-raidistas-orillas-coleccion-ss26': {
+    es: {
+      title: 'Raidistas — "Orillas" | Colección SS/26',
+      description:
+        'Participación en el desarrollo de estilismo para la colección SS/26 de Raidistas, trabajando en la selección, construcción y coordinación de looks, acompañando la identidad visual y conceptual de la propuesta.',
+    },
+    en: {
+      title: 'Raidistas — "Orillas" | SS/26 Collection',
+      description:
+        "Involvement in styling development for Raidistas' SS/26 collection, working on the selection, construction and coordination of looks, in line with the visual and conceptual identity of the proposal.",
+    },
+  },
   '01-la-memoria-de-las-manos': {
     es: {
       title: '"La Memoria de las Manos" | Dirección Creativa, Estilismo y Fotografía',
