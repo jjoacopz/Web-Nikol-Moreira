@@ -302,6 +302,18 @@ export const projectsMeta = {
         "Styling development for Disociado, a collection designed by Santiago Turrión. Working from the garments proposed by the designer, looks were built to accompany and strengthen the collection's concept.",
     },
   },
+  '26-branding-identidad-visual': {
+    es: {
+      title: 'Nikol Moreira | Branding, Identidad Visual y Aplicaciones Gráficas',
+      description:
+        'Desarrollo de identidad visual desde la conceptualización hasta su aplicación. Creación de logotipos, paletas cromáticas, selección tipográfica, manuales de marca y diseño de piezas gráficas y digitales para distintos soportes y canales de comunicación.',
+    },
+    en: {
+      title: 'Nikol Moreira | Branding, Visual Identity and Graphic Applications',
+      description:
+        'Visual identity development from conceptualization through to application. Creation of logotypes, color palettes, typography selection, brand manuals, and graphic and digital piece design for different media and communication channels.',
+    },
+  },
   '01-la-memoria-de-las-manos': {
     es: {
       title: '"La Memoria de las Manos" | Dirección Creativa, Estilismo y Fotografía',
