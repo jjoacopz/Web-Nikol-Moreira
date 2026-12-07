@@ -314,6 +314,18 @@ export const projectsMeta = {
         'Visual identity development from conceptualization through to application. Creation of logotypes, color palettes, typography selection, brand manuals, and graphic and digital piece design for different media and communication channels.',
     },
   },
+  '27-rediseña-expo-uruguay-sostenible': {
+    es: {
+      title: 'Rediseña — Expo Uruguay Sostenible | Estilismo',
+      description:
+        'Desarrollo y armado de estilismos en el marco de la presentación de Rediseña, impulsada por MVD Shopping y el Ministerio de Ambiente. Trabajo con prendas del archivo de Rediseña, selección de piezas, composición de looks y coordinación de vestuario y pasarela.',
+    },
+    en: {
+      title: 'Rediseña — Sustainable Uruguay Expo | Styling',
+      description:
+        "Styling development and setup for the presentation of Rediseña, driven by MVD Shopping and the Ministry of Environment. Work with garments from the Rediseña archive, piece selection, look composition, and wardrobe and runway coordination.",
+    },
+  },
   '01-la-memoria-de-las-manos': {
     es: {
       title: '"La Memoria de las Manos" | Dirección Creativa, Estilismo y Fotografía',
