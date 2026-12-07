@@ -326,6 +326,18 @@ export const projectsMeta = {
         "Styling development and setup for the presentation of Rediseña, driven by MVD Shopping and the Ministry of Environment. Work with garments from the Rediseña archive, piece selection, look composition, and wardrobe and runway coordination.",
     },
   },
+  '28-raidistas-orillas-ecommerce-ss26': {
+    es: {
+      title: 'Raidistas — "Orillas" | Fotografía E-commerce SS/26',
+      description:
+        'Desarrollo de estilismo para las fotografías de producto destinadas a la web de Raidistas, trabajando en la selección, armado y coordinación de looks para la presentación online de la colección SS/26.',
+    },
+    en: {
+      title: 'Raidistas — "Orillas" | E-commerce Photography SS/26',
+      description:
+        "Styling development for the product photography for Raidistas' website, working on the selection, styling and coordination of looks for the online presentation of the SS/26 collection.",
+    },
+  },
   '01-la-memoria-de-las-manos': {
     es: {
       title: '"La Memoria de las Manos" | Dirección Creativa, Estilismo y Fotografía',
