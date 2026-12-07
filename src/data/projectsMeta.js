@@ -350,6 +350,18 @@ export const projectsMeta = {
         "Involvement in styling development for Raidistas' SS/26 collection, working on the selection, construction and coordination of looks, in line with the visual and conceptual identity of the proposal.",
     },
   },
+  '30-mvd-models-renovacion-fotos': {
+    es: {
+      title: 'MVD Models — Renovación de Fotos | Estilismo',
+      description:
+        'Desarrollo de estilismo para la renovación de fotografías de la modelo Sofía Pereira, en una producción para MVD Models. A cargo de la selección, armado y coordinación de looks, con prendas de Studio Tres y Alfonsina González. Fotografía de Fefo Díaz.',
+    },
+    en: {
+      title: 'MVD Models — Photo Renewal | Styling',
+      description:
+        'Styling development for the photo renewal of model Sofía Pereira, in a production for MVD Models. Responsible for the selection, styling and coordination of looks, using garments from Studio Tres and Alfonsina González. Photography by Fefo Díaz.',
+    },
+  },
   '01-la-memoria-de-las-manos': {
     es: {
       title: '"La Memoria de las Manos" | Dirección Creativa, Estilismo y Fotografía',
