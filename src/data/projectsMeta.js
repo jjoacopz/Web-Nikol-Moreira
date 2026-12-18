@@ -374,6 +374,18 @@ export const projectsMeta = {
         "Styling for MVD Shopping's Christmas campaign, developing festive looks from garments and proposals by the different brands that make up the shopping center. A proposal designed to bring together and represent the diversity of brands and styles in a single campaign.",
     },
   },
+  '32-pavor-fashion-film': {
+    es: {
+      title: 'PAVOR | Fashion Film',
+      description:
+        'Estilismo para PAVOR, un fashion film presentado en el marco del IISAFF (International Independent Student Film Festival). Proyecto audiovisual que desarrolla una propuesta estética y conceptual a través de la moda, el vestuario y el lenguaje cinematográfico.',
+    },
+    en: {
+      title: 'PAVOR | Fashion Film',
+      description:
+        'Styling for PAVOR, a fashion film presented at the IISAFF (International Independent Student Film Festival). An audiovisual project that develops an aesthetic and conceptual proposal through fashion, costume and cinematic language.',
+    },
+  },
   '01-la-memoria-de-las-manos': {
     es: {
       title: '"La Memoria de las Manos" | Dirección Creativa, Estilismo y Fotografía',
