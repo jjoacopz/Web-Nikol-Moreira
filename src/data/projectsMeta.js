@@ -362,6 +362,18 @@ export const projectsMeta = {
         'Styling development for the photo renewal of model Sofía Pereira, in a production for MVD Models. Responsible for the selection, styling and coordination of looks, using garments from Studio Tres and Alfonsina González. Photography by Fefo Díaz.',
     },
   },
+  '31-mvd-shopping-campaña-navidad': {
+    es: {
+      title: 'MVD Shopping — Campaña de Navidad | Estilismo',
+      description:
+        'Estilismo para la campaña de Navidad de MVD Shopping, con desarrollo de looks festivos a partir de prendas y propuestas de las distintas marcas que integran el shopping. Una propuesta pensada para reunir y representar la diversidad de marcas y estilos en una misma campaña.',
+    },
+    en: {
+      title: 'MVD Shopping — Christmas Campaign | Styling',
+      description:
+        "Styling for MVD Shopping's Christmas campaign, developing festive looks from garments and proposals by the different brands that make up the shopping center. A proposal designed to bring together and represent the diversity of brands and styles in a single campaign.",
+    },
+  },
   '01-la-memoria-de-las-manos': {
     es: {
       title: '"La Memoria de las Manos" | Dirección Creativa, Estilismo y Fotografía',
